@@ -1,0 +1,14 @@
+{
+  "weibo": {
+    "apiKey": "",
+    "cookie": ""
+  },
+  "toutiao": {
+    "apiKey": ""
+  },
+  "baidu": {
+    "apiKey": "",
+    "cookie": ""
+  },
+  "proxy": ""
+}
